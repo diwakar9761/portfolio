@@ -4,7 +4,13 @@
   perspective: none;
   overflow: clip;
 }
-
 .visual-grid {
   transform: rotate(-24deg) scale(1.3) skewY(-8deg);
+}
+a.button.whatsapp {
+    background: #1DAA61;
+    border-radius: 25px;
+}
+a.button.whatsapp:hover {
+    color: #fff;
 }
